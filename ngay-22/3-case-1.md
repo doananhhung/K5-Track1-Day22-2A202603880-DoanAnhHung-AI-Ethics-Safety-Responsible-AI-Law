@@ -1,4 +1,4 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — Phần mềm tuyển dụng gia sư của iTutorGroup (EEOC v. iTutorGroup)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | iTutorGroup (3 công ty liên kết: iTutorGroup, Inc.; Shanghai Ping'An Intelligent Education Technology Co., Ltd.; và Tutor Group Limited) · phần mềm nhận và sàng lọc hồ sơ tuyển dụng gia sư trực tuyến [1], [2] |
+| 2. Thời gian, địa điểm / bối cảnh | Năm 2020 (EEOC khởi kiện ngày 05/05/2022 và công bố hòa giải ngày 11/09/2023) · Mỹ (tuyển dụng gia sư làm việc từ xa tại Mỹ để dạy tiếng Anh trực tuyến cho học viên tại Trung Quốc; vụ kiện Civil Action No. 1:22-cv-02565 tại Tòa án Quận Đông New York) [1], [2] |
+| 3. AI được dùng để làm gì | Tự động tiếp nhận và sàng lọc hồ sơ ứng tuyển vị trí gia sư tiếng Anh trực tuyến trên nền tảng tuyển dụng của iTutorGroup [1], [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Đã xảy ra sự cố và dẫn đến kiện tụng, hòa giải pháp lý: theo cáo buộc của EEOC, iTutorGroup lập trình phần mềm tuyển dụng tự động loại ứng viên nữ từ 55 tuổi trở lên và ứng viên nam từ 60 tuổi trở lên, vi phạm Đạo luật Chống phân biệt đối xử về tuổi tác trong việc làm (ADEA). Sau vụ kiện do EEOC khởi xướng dưới Sáng kiến AI và Công bằng Thuật toán (Artificial Intelligence and Algorithmic Fairness Initiative), iTutorGroup ký thỏa thuận hòa giải (consent decree) bồi thường tiền và áp dụng các biện pháp khắc phục phi tài chính [1], [2] |
+| 5. Số liệu có nguồn | Ngưỡng lọc tự động: loại ứng viên nữ từ 55 tuổi trở lên và ứng viên nam từ 60 tuổi trở lên trong đợt tuyển dụng năm 2020 [1], [2]<br>Hơn 200 ứng viên đủ điều kiện tại Mỹ bị phần mềm tự động từ chối vì tuổi tác [1], [2]<br>365.000 USD tiền bồi thường phân bổ cho các ứng viên bị từ chối tự động theo thỏa thuận hòa giải (consent decree) [2] |
+| 6. Nguồn | [1] "EEOC Sues iTutorGroup for Age Discrimination" · U.S. Equal Employment Opportunity Commission (EEOC) · 05/05/2022 · https://www.eeoc.gov/newsroom/eeoc-sues-itutorgroup-age-discrimination<br>[2] "iTutorGroup to Pay $365,000 to Settle EEOC Discriminatory Hiring Suit" · U.S. Equal Employment Opportunity Commission (EEOC) · 11/09/2023 · https://www.eeoc.gov/newsroom/itutorgroup-pay-365000-settle-eeoc-discriminatory-hiring-suit |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** EEOC khởi kiện iTutorGroup ngày 05/05/2022 (Civil Action No. 1:22-cv-02565) dưới Sáng kiến AI và Công bằng Thuật toán và công bố thỏa thuận hòa giải (consent decree) ngày 11/09/2023 với mức bồi thường 365.000 USD cùng các yêu cầu về chính sách, thông báo, đào tạo và giám sát của EEOC; theo cáo buộc trong đơn kiện của EEOC, phần mềm tự động loại nữ từ 55 tuổi và nam từ 60 tuổi, làm hơn 200 ứng viên đủ điều kiện tại Mỹ bị từ chối [1], [2].<br>**Nhận định của tôi:** việc tích hợp ngưỡng tuổi cứng khác nhau giữa nam và nữ ngay ở bước sàng lọc tự động khiến ứng viên bị loại hoàn toàn trước khi nhân sự đánh giá chuyên môn, cho thấy rủi ro cao khi triển khai công cụ tuyển dụng tự động mà thiếu kiểm thử pháp lý và cơ chế kiểm duyệt của con người; đây là phân tích của tôi từ mô tả vụ việc.<br>**Chưa có bằng chứng:** nguồn EEOC không công bố chi tiết kỹ thuật bên trong phần mềm (chưa rõ hệ thống có dùng mô hình machine learning hay chỉ là luật lọc cứng theo ngày sinh và giới tính), không công bố tổng số hồ sơ đã nộp để tính tỷ lệ bị loại, và không nêu mức thiệt hại thu nhập cụ thể của từng ứng viên. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Hồ sơ ứng tuyển gia sư (chứa ngày sinh và giới tính) bị phần mềm tuyển dụng tự động sàng lọc và ra quyết định loại ngay khi nộp, trước khi nhân sự tuyển dụng xem xét năng lực chuyên môn [1], [2] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên nữ từ 55 tuổi trở lên và ứng viên nam từ 60 tuổi trở lên tại Mỹ (những người không trực tiếp vận hành hệ thống); gia đình hoặc người phụ thuộc của ứng viên bị mất thu nhập tiềm năng; bộ phận tuyển dụng của iTutorGroup; doanh nghiệp iTutorGroup (3 công ty liên kết) [1], [2] |
+| 3. Failure mode | **Thiên lệch (Bias / fairness):** có căn cứ trực tiếp trong nguồn [1], [2] do phần mềm được lập trình để tự động loại nữ từ 55 tuổi trở lên và nam từ 60 tuổi trở lên.<br>**Không chuyển người (Escalation failure):** có căn cứ từ mô tả "tự động từ chối" (automatically reject) trong nguồn [1], [2], cho thấy hồ sơ bị loại thẳng mà không chuyển sang nhân sự đánh giá theo năng lực chuyên môn. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu về kiến trúc mã nguồn đầy đủ. **Giả thuyết:** lớp **System message và grounding** (quy tắc nghiệp vụ và logic lọc đầu vào) kết hợp lớp **Safety system** (thiếu rào chắn kiểm tra tuân thủ luật chống phân biệt đối xử và thiếu quy tắc chuyển người), vì nguồn [1], [2] mô tả iTutorGroup "lập trình phần mềm tuyển dụng để tự động loại" theo ngưỡng tuổi 55 (nữ) và 60 (nam), không nêu lỗi phát sinh từ model học máy. |
+| 5. Harm xảy ra là gì? | **Ứng viên nữ từ 55 tuổi và nam từ 60 tuổi trở lên tại Mỹ:** bị từ chối tự động dù đủ điều kiện chuyên môn, dẫn đến mất cơ hội việc làm và thu nhập, đồng thời chịu phân biệt đối xử theo tuổi và giới tính (**đã xảy ra** với hơn 200 ứng viên theo cáo buộc của EEOC dẫn đến hòa giải [1], [2]).<br>**Gia đình hoặc người phụ thuộc của ứng viên:** chịu ảnh hưởng thu nhập gián tiếp (**nguy cơ**, nguồn không đo lường trực tiếp).<br>**Bộ phận tuyển dụng của iTutorGroup:** bỏ sót nhóm gia sư có kinh nghiệm và vận hành quy trình trái luật lao động (**nguy cơ** vận hành).<br>**Doanh nghiệp iTutorGroup:** phải bồi thường 365.000 USD theo thỏa thuận hòa giải, chịu các nghĩa vụ khắc phục phi tài chính dưới sự giám sát của EEOC và tổn hại uy tín (**đã xảy ra** theo [2]). |
+| 6. Harm lens | Opportunity loss (mất cơ hội việc làm) · Dignity loss (tổn hại phẩm giá do phân biệt tuổi tác và giới tính) · Financial loss (thiệt hại tài chính của doanh nghiệp và nguy cơ mất thu nhập của ứng viên) |
+| 7. Severity | Cao: nguồn [1], [2] mô tả hơn 200 ứng viên đủ điều kiện bị tước trực tiếp cơ hội việc làm vì tuổi tác và doanh nghiệp phải trả 365.000 USD cùng các biện pháp khắc phục dưới sự giám sát của EEOC |
+| 8. Scale | Hơn 200 ứng viên đủ điều kiện tại Mỹ bị tự động từ chối theo mô tả của EEOC [1], [2] (chưa có dữ liệu về tổng số hồ sơ nộp trên toàn hệ thống) |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** chấm Cao dựa trên hậu quả trực tiếp nêu ở [1], [2] (hơn 200 ứng viên đủ điều kiện mất cơ hội việc làm và mức hòa giải 365.000 USD). **Scale** dẫn trực tiếp số liệu hơn 200 ứng viên tại Mỹ từ [1], [2]. **Probability** ghi `Chưa đủ dữ liệu để đánh giá` vì dù nguồn nêu nhóm nữ từ 55 tuổi và nam từ 60 tuổi bị loại tự động, nguồn không công bố tổng số hồ sơ ứng tuyển hoặc cơ cấu độ tuổi để tính xác suất lỗi trên toàn bộ ứng viên. **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì nguồn chỉ nêu bối cảnh năm 2020 mà không công bố thời lượng cụ thể bộ lọc vận hành hay tần suất từ chối theo tuần/tháng. |

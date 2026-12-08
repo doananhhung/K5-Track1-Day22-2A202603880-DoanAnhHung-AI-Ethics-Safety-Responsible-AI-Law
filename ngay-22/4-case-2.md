@@ -1,4 +1,4 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Hệ thống sàng lọc ứng viên AI của Workday (Mobley v. Workday, Inc.)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -6,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Workday, Inc. · hệ thống phần mềm quản trị nhân sự (HCM) và công cụ sàng lọc, chấm điểm, xếp hạng hồ sơ ứng viên bằng AI/thuật toán [1], [2] |
+| 2. Thời gian, địa điểm / bối cảnh | Các đơn ứng tuyển của nguyên đơn từ năm 2017; vụ kiện khởi xướng năm 2023 (lệnh tòa về đề nghị hủy kiện ngày 12/07/2024; lệnh chứng nhận sơ bộ collective action ngày 16/05/2025) · Mỹ (Tòa án Quận Bắc California, số hiệu 3:23-cv-00770-RFL, Thẩm phán Rita F. Lin) [1], [2] |
+| 3. AI được dùng để làm gì | Chấm điểm, sắp xếp, xếp hạng và sàng lọc hồ sơ ứng viên tự động thay mặt các doanh nghiệp khách hàng sử dụng nền tảng tuyển dụng Workday [1], [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Vụ kiện tập thể đang diễn tiến về nguy cơ và cáo buộc phân biệt đối xử thuật toán: nguyên đơn Derek Mobley (nam giới người Mỹ gốc Phi, trên 40 tuổi, có tình trạng khuyết tật) cáo buộc công cụ sàng lọc AI của Workday tự động loại hồ sơ của mình hơn 100 lần, gây tác động phân biệt đối xử (disparate impact) theo chủng tộc (Title VII), tuổi tác (ADEA) và khuyết tật (ADA). Ngày 12/07/2024, tòa bác lập luận "employment agency" nhưng cho phép vụ kiện tiếp tục theo học thuyết "agent" (nhà cung cấp công cụ AI có thể chịu trách nhiệm trực tiếp khi doanh nghiệp ủy quyền khâu sàng lọc). Ngày 16/05/2025, tòa chấp thuận chứng nhận sơ bộ vụ kiện tập thể toàn quốc theo ADEA cho ứng viên từ 40 tuổi trở lên [1], [2], [3] |
+| 5. Số liệu có nguồn | Hơn 100 vị trí việc làm (100-plus jobs) mà nguyên đơn Derek Mobley cáo buộc đã nộp hồ sơ qua nền tảng Workday và đều bị từ chối [1]<br>Nhóm ứng viên từ 40 tuổi trở lên là phạm vi chứng nhận sơ bộ collective action toàn quốc theo ADEA, áp dụng cho các đơn bị từ chối từ ngày 24/09/2020 trở đi [2]<br>Khoảng 1,1 tỷ lượt hồ sơ ứng tuyển (1.1 billion applications) được Workday nêu trong hồ sơ tố tụng là đã bị từ chối thông qua công cụ phần mềm của hãng trong giai đoạn liên quan [2] |
+| 6. Nguồn | [1] Mobley v. Workday, Inc., 740 F. Supp. 3d 796 (Order Granting in Part and Denying in Part Motion to Dismiss, Case No. 3:23-cv-00770-RFL) · U.S. District Court for the Northern District of California (FindLaw Caselaw) · 12/07/2024 · https://caselaw.findlaw.com/court/us-dis-crt-n-d-cal/116378658.html<br>[2] Mobley v. Workday, Inc., Order Granting Preliminary Certification (Case No. 3:23-cv-00770-RFL, Dkt. No. 175) · U.S. District Court for the Northern District of California (Justia) · 16/05/2025 · https://cases.justia.com/federal/district-courts/california/candce/3:2023cv00770/408645/175/0.pdf<br>[3] EEOC Amicus Curiae Brief in Mobley v. Workday, Inc. · U.S. Equal Employment Opportunity Commission (EEOC) · 09/04/2024 · https://www.eeoc.gov/litigation/briefs/mobley-v-workday-inc |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** EEOC nộp văn bản tham gia tố tụng (amicus brief) ngày 09/04/2024 ủng hộ việc áp dụng luật chống phân biệt đối xử với nhà cung cấp phần mềm [3]; ngày 12/07/2024, Tòa án Quận Bắc California ban hành lệnh cho phép các yêu cầu kiện disparate impact tiếp tục theo học thuyết "agent" [1]; ngày 16/05/2025, tòa chấp thuận chứng nhận sơ bộ collective action toàn quốc theo ADEA cho nhóm ứng viên từ 40 tuổi trở lên bị từ chối từ ngày 24/09/2020 trở đi [2]. Con số hơn 100 đơn bị từ chối là cáo buộc trong đơn kiện được tòa ghi nhận ở bước xem xét sơ bộ [1], còn khoảng 1,1 tỷ lượt hồ sơ bị từ chối là quy mô tổng hồ sơ qua công cụ Workday được nêu trong giai đoạn chứng nhận [2].<br>**Nhận định của tôi:** vụ kiện cho thấy rủi ro khuếch đại quy mô khi một nền tảng AI tuyển dụng dùng chung phục vụ rất nhiều doanh nghiệp, vì cùng một thiên lệch hoặc cấu hình lọc có thể khiến một ứng viên bị loại lặp lại ở nhiều nơi; đây là phân tích của tôi từ hồ sơ tố tụng.<br>**Chưa có bằng chứng:** tòa chưa ban hành phán quyết cuối cùng kết luận công cụ của Workday thực sự gây phân biệt đối xử trái luật hay mắc lỗi kỹ thuật cụ thể nào; chưa có số liệu kiểm chứng về số ứng viên đủ điều kiện bị loại oan trong tổng số 1,1 tỷ lượt từ chối; và kiến trúc, dữ liệu huấn luyện chi tiết của mô hình AI Workday chưa được công bố công khai trong các lệnh tòa. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Hồ sơ ứng tuyển được hệ thống AI của Workday chấm điểm, xếp hạng và sàng lọc loại tự động trước khi nhà tuyển dụng tại doanh nghiệp khách hàng trực tiếp xem xét [1], [2] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên tìm việc từ 40 tuổi trở lên, ứng viên thuộc nhóm thiểu số về chủng tộc hoặc có tình trạng khuyết tật (những người không trực tiếp vận hành phần mềm); gia đình hoặc người phụ thuộc của ứng viên; các doanh nghiệp khách hàng dùng nền tảng Workday; nhà cung cấp công cụ AI Workday, Inc. [1], [2] |
+| 3. Failure mode | **Thiên lệch (Bias / fairness):** có căn cứ từ cáo buộc trọng tâm trong đơn kiện và quyết định cho phép tiếp tục tố tụng theo disparate impact của tòa [1], [2] về việc công cụ sàng lọc tạo bất lợi có hệ thống theo tuổi tác, chủng tộc hoặc khuyết tật (lưu ý đây là cáo buộc đang xét xử, chưa có phán quyết cuối cùng).<br>**Tin AI quá mức (Over reliance) và Không chuyển người (Escalation failure):** có căn cứ từ lập luận trong lệnh tòa [1] rằng các doanh nghiệp ủy quyền khâu sàng lọc và loại hồ sơ cho công cụ tự động của Workday thay vì để con người tự xem xét ứng viên. |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu vì mô hình và cấu hình thuật toán của Workday không công bố công khai và vụ kiện chưa kết thúc giai đoạn thu thập chứng cứ. **Giả thuyết:** lớp **Model** (dữ liệu huấn luyện lịch sử và trọng số chấm điểm có thể chứa biến proxy về tuổi tác, chủng tộc hoặc khoảng trống nghề nghiệp) kết hợp lớp **Safety system** (thiếu kiểm định disparate impact và thiếu quy tắc chuyển hồ sơ sát ngưỡng sang người duyệt), dựa trên mô tả trong [1], [2] về việc công cụ AI chấm điểm, sắp xếp và sàng lọc tự động. |
+| 5. Harm xảy ra là gì? | **Ứng viên (từ 40 tuổi trở lên, da màu, khuyết tật):** nguy cơ bị từ chối lặp lại trên nhiều nhà tuyển dụng cùng dùng Workday, dẫn đến mất cơ hội việc làm kéo dài và bị đối xử bất công (**nguy cơ** ở quy mô tập thể; riêng nguyên đơn Derek Mobley nêu đã bị từ chối hơn 100 lần theo [1], nhưng tòa chưa kết luận lỗi do thuật toán).<br>**Gia đình hoặc người phụ thuộc của ứng viên:** chịu ảnh hưởng thu nhập gián tiếp nếu ứng viên thất nghiệp kéo dài (**nguy cơ**, nguồn không đo lường trực tiếp).<br>**Doanh nghiệp khách hàng dùng Workday:** nguy cơ bỏ sót nhân sự phù hợp và gánh rủi ro pháp lý liên đới trong tuyển dụng (**nguy cơ**).<br>**Workday, Inc.:** phát sinh chi phí tố tụng kéo dài, tiền lệ bị kiện trực tiếp theo học thuyết "agent" (**đã xảy ra** theo [1], [2]) và nguy cơ trách nhiệm bồi thường quy mô lớn cùng tổn hại uy tín (**nguy cơ**). |
+| 6. Harm lens | Opportunity loss (mất cơ hội tiếp cận việc làm trên nhiều doanh nghiệp) · Dignity loss (tổn hại phẩm giá nếu bị phân biệt đối xử theo tuổi, chủng tộc, khuyết tật) · Financial loss (nguy cơ mất thu nhập của ứng viên và rủi ro tài chính pháp lý của nhà cung cấp) |
+| 7. Severity | Cao (ở mức nguy cơ tập thể): lệnh tòa [1], [2] cho thấy nếu cáo buộc đúng, công cụ dùng chung bởi nhiều nhà tuyển dụng có thể tước quyền tiếp cận sân chơi việc làm bình đẳng của nhóm ứng viên được pháp luật bảo vệ (riêng nguyên đơn nêu bị từ chối hơn 100 vị trí [1]) |
+| 8. Scale | Phạm vi chứng nhận tố tụng sơ bộ bao phủ nhóm ứng viên từ 40 tuổi trở lên trong khoảng 1,1 tỷ lượt hồ sơ bị từ chối qua công cụ Workday từ ngày 24/09/2020 (riêng nguyên đơn nêu bị loại hơn 100 vị trí) [1], [2]; tuy nhiên chưa xác định được số người thực sự bị loại oan do thiên lệch vì vụ kiện chưa xét xử nội dung |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** chấm Cao (ở mức nguy cơ) dựa trên hậu quả tiếp cận việc làm nêu trong [1], [2] (nguyên đơn cáo buộc bị loại hơn 100 lần và tòa cho phép vụ kiện tập thể tiếp tục). **Scale** dẫn trực tiếp phạm vi tố tụng sơ bộ từ [1], [2] (ứng viên từ 40 tuổi trở lên trong khoảng 1,1 tỷ lượt từ chối từ ngày 24/09/2020), đồng thời tách bạch rằng đây chưa phải số ca đã được tòa kết luận bị loại oan. **Probability** và **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì vụ kiện chưa kết thúc và các nguồn [1], [2], [3] không công bố tỷ lệ hồ sơ bị loại sai theo nhóm nhân khẩu học hay tần suất lỗi theo chu kỳ thời gian. |

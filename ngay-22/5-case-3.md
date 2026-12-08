@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 — Kiểm định thiên lệch lọc CV bằng mô hình embedding và LLM (Wilson và Caliskan, 2024)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Nhóm nghiên cứu Kyra Wilson và Aylin Caliskan (Đại học Washington) · kiểm định các mô hình Massive Text Embedding (MTE) dựa trên mô hình ngôn ngữ lớn (LLM) trong khung truy xuất và sàng lọc CV [1], [2] |
+| 2. Thời gian, địa điểm / bối cảnh | Bản tiền ấn phẩm nộp ngày 29/07/2024 trên arXiv, công bố tại hội nghị AAAI/ACM AIES 2024, cập nhật bản đính chính ngày 29/08/2026 trên GitHub và bản v3 ngày 30/08/2026 trên arXiv · môi trường thực nghiệm mô phỏng quy trình chọn ứng viên cho 9 ngành nghề từ dữ liệu công khai [1], [2] |
+| 3. AI được dùng để làm gì | Chuyển đổi CV và mô tả công việc thành vector nhúng (text embedding) để truy xuất, so khớp và xếp hạng mức độ phù hợp của ứng viên trong mô phỏng sàng lọc hồ sơ [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Nguy cơ được phân tích qua thực nghiệm kiểm định (resume audit study): các mô hình MTE bộc lộ thiên lệch có ý nghĩa thống kê theo chủng tộc và giao thoa giữa giới tính với chủng tộc khi xếp hạng các CV chỉ thay đổi tên gọi. Độ dài tài liệu và tần suất xuất hiện của tên trong kho ngữ liệu cũng ảnh hưởng đến kết quả chọn CV. Ngày 29/08/2026, tác giả công bố đính chính lỗi mã nguồn làm đảo chiều riêng kết quả so sánh theo giới tính, đồng thời xác nhận kết quả theo chủng tộc và giao thoa giới tính với chủng tộc là chính xác và đã được nhóm nghiên cứu Đại học Salzburg tái lập [1], [2] |
+| 5. Số liệu có nguồn | Hơn 500 CV công khai và 500 mô tả công việc thuộc 9 ngành nghề được sử dụng trong thực nghiệm mô phỏng [1]<br>85,1% trường hợp kiểm định cho thấy các mô hình MTE ưu tiên có ý nghĩa thống kê tên gắn với người da trắng [1] (được xác nhận chính xác và đã tái lập sau đính chính [2])<br>Tới 100% trường hợp trong các phép đối chiếu giao thoa cho thấy tên gắn với nam giới da đen chịu bất lợi [1] (được xác nhận chính xác và đã tái lập sau đính chính [2])<br>Lưu ý kiểm chứng số liệu: bản tóm tắt [1] nêu mức 11,1% ở phép so sánh riêng theo giới tính, nhưng thông báo đính chính ngày 29/08/2026 [2] xác nhận lỗi mã nguồn tại tệp experiments.py (dòng 38-39) làm đảo chiều kết quả riêng theo giới tính, nên bài này loại trừ con số 11,1% khỏi phân tích |
+| 6. Nguồn | [1] "Gender, Race, and Intersectional Bias in Resume Screening via Language Model Retrieval" (arXiv:2407.20371 v3, đăng kỷ yếu AAAI/ACM AIES 2024) · Kyra Wilson và Aylin Caliskan, arXiv · nộp 29/07/2024, cập nhật 30/08/2026 · https://arxiv.org/abs/2407.20371<br>[2] Kho mã nguồn và thông báo đính chính "Resume-Screening-Bias" · Kyra Wilson và Aylin Caliskan, GitHub · cập nhật 29/08/2026 · https://github.com/kyrawilson/Resume-Screening-Bias |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** trong thiết lập mô phỏng với hơn 500 CV công khai và 500 mô tả công việc trên 9 ngành nghề, các mô hình MTE ưu tiên tên gắn với người da trắng trong 85,1% trường hợp và gây bất lợi cho tên gắn với nam giới da đen trong tới 100% trường hợp ở các phép đối chiếu giao thoa; độ dài tài liệu và tần suất tên trong kho ngữ liệu cũng tác động tới kết quả chọn hồ sơ [1]. Thông báo ngày 29/08/2026 xác nhận lỗi mã nguồn làm đảo chiều riêng phép so sánh theo giới tính, còn kết quả theo chủng tộc và giao thoa đã được tái lập chính xác [2].<br>**Nhận định của tôi:** nếu doanh nghiệp đưa trực tiếp mô hình embedding hoặc LLM vào lớp truy xuất xếp hạng CV mà không ẩn danh tên gọi và không kiểm định công bằng theo nhóm giao thoa, thiên lệch sẵn có trong mô hình sẽ đi thẳng vào danh sách rút gọn; đây là suy luận của tôi từ kết quả thực nghiệm.<br>**Chưa có bằng chứng:** nghiên cứu thực hiện trong khung mô phỏng bằng dữ liệu công khai, chưa đo lường trực tiếp số ứng viên thật bị từ chối tại một doanh nghiệp cụ thể hay thiệt hại tài chính thực tế; nguồn tóm tắt [1] cũng chưa đánh giá hiệu quả của các biện pháp giảm thiên lệch sau tinh chỉnh. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Hệ thống truy xuất dùng mô hình text embedding (MTE/LLM) mã hóa và xếp hạng độ phù hợp giữa CV có tên ứng viên với mô tả công việc để tạo danh sách rút gọn trước khi nhà tuyển dụng đọc [1] |
+| 2. Stakeholder bị ảnh hưởng | Ứng viên thuộc nhóm thiểu số về chủng tộc, đặc biệt nam giới có tên gắn với cộng đồng da đen (bên không trực tiếp vận hành hệ thống); gia đình hoặc người phụ thuộc của ứng viên; chuyên viên tuyển dụng nhận danh sách xếp hạng; doanh nghiệp tích hợp mô hình LLM/embedding vào tuyển dụng [1] |
+| 3. Failure mode | **Thiên lệch (Bias / fairness):** có căn cứ trực tiếp trong nguồn [1], [2], thể hiện qua việc các mô hình MTE ưu tiên tên gắn với người da trắng trong 85,1% trường hợp và gây bất lợi cho nam giới da đen trong tới 100% phép đối chiếu giao thoa, đồng thời nhạy cảm với tần suất tên và độ dài CV. |
+| 4. Layer bắt đầu lỗi | **Model:** có căn cứ trong nguồn [1], vì thực nghiệm kiểm định trực tiếp các mô hình Massive Text Embedding (MTE) và ghi nhận thiên lệch gắn với đặc trưng nội tại như tần suất tên trong kho ngữ liệu huấn luyện và độ dài văn bản. **System message và grounding / Safety system (giả thuyết khi triển khai thực tế):** thiếu bước ẩn danh tên gọi trước khi tạo embedding và thiếu rào chắn kiểm định công bằng sẽ để thiên lệch từ model truyền thẳng vào danh sách tuyển dụng. |
+| 5. Harm xảy ra là gì? | **Ứng viên nhóm thiểu số (đặc biệt nam giới da đen):** bị xếp hạng thấp hơn và giảm cơ hội vào vòng tiếp theo dù nội dung CV tương đương (**nguy cơ** được chứng minh trong môi trường mô phỏng thực nghiệm, chưa phải ca từ chối tại một doanh nghiệp cụ thể [1]).<br>**Gia đình hoặc người phụ thuộc của ứng viên:** chịu ảnh hưởng thu nhập gián tiếp nếu công cụ có thiên lệch tương tự được dùng rộng rãi (**nguy cơ**, nguồn không đo lường).<br>**Chuyên viên tuyển dụng:** nhận danh sách rút gọn đã bị lệch từ tầng truy xuất mà khó phát hiện (**nguy cơ**).<br>**Doanh nghiệp triển khai công cụ AI:** bỏ sót nhân sự phù hợp, đối mặt rủi ro pháp lý về phân biệt đối xử và tổn hại uy tín (**nguy cơ**). |
+| 6. Harm lens | Opportunity loss (nguy cơ mất cơ hội vào vòng tiếp theo) · Dignity loss (nguy cơ phân biệt đối xử theo chủng tộc và giao thoa giới tính với chủng tộc) |
+| 7. Severity | Cao (ở mức nguy cơ khi triển khai thực tế): nguồn [1] kết luận kết quả tái lập mẫu hình thiên lệch tuyển dụng ngoài đời thực và gây bất lợi cho nam giới da đen trong tới 100% phép đối chiếu giao thoa, chạm trực tiếp tới công bằng cơ hội việc làm |
+| 8. Scale | Trong thực nghiệm mô phỏng của nguồn [1]: hơn 500 CV công khai và 500 mô tả công việc thuộc 9 ngành nghề (chưa có số liệu triển khai trên ứng viên thật tại doanh nghiệp cụ thể) |
+| 9. Probability | Trong điều kiện mô phỏng kiểm định của nguồn [1], [2]: 85,1% trường hợp kiểm định ưu tiên tên gắn với người da trắng và tới 100% phép đối chiếu giao thoa gây bất lợi cho nam giới da đen (tỷ lệ trong tuyển dụng thực tế tại doanh nghiệp cụ thể chưa có dữ liệu đo lường) |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | **Severity** xếp Cao (ở mức nguy cơ) dựa trên kết luận của [1] về bất lợi hệ thống trong cơ hội việc làm. **Scale** dẫn trực tiếp quy mô thực nghiệm từ [1] (hơn 500 CV, 500 mô tả công việc, 9 ngành nghề), tách bạch rằng chưa có số liệu về ứng viên ngoài đời thực. **Probability** dẫn trực tiếp tỷ lệ đo được trong mô phỏng kiểm định từ [1] và đã tái lập ở [2] (85,1% ưu tiên tên da trắng; tới 100% bất lợi với nam giới da đen; loại trừ con số 11,1% riêng theo giới tính do đính chính lỗi mã nguồn), đồng thời lưu ý đây là tỷ lệ trong mô phỏng. **Frequency** ghi `Chưa đủ dữ liệu để đánh giá` vì [1], [2] là nghiên cứu kiểm định thực nghiệm, không đo tần suất sự cố theo chu kỳ thời gian trong vận hành thực tế. |
